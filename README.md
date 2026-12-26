@@ -1,8 +1,8 @@
-- 👋 Hi, I’m Arvin Brian
-- 👀 All things coding, IT and DBMS
-- 🌱 A CS Major in the making!
-- 📫 Happy Coding <3
-\nLeetCode: https://leetcode.com/u/Warlocked/
+Hi, I’m Arvin Brian
+Working as a SDE with experience in large scale Event Driven E-Commerce Platform dev using Java, SpringBoot, Microservices, Kafka and GraphQL
+and Oracle On-Prem to GCP BiqQuery Data/Code Migration, working closing in MySQL and GCP
+
+- LeetCode: https://leetcode.com/u/Warlocked/
 
 <!---
 TheRealBrian0/TheRealBrian0 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
